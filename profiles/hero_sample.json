@@ -1,0 +1,56 @@
+{
+  "name": "HeroSample",
+  "manual_priority": [
+    "PowerBuff",
+    "BladeSummon",
+    "RagingBlow",
+    "PanicSlash"
+  ],
+  "manual_skills": [
+    {
+      "name": "RagingBlow",
+      "delay": 0.72,
+      "cooldown": 0.0,
+      "damage_percent": 310,
+      "hit_count": 6
+    },
+    {
+      "name": "PanicSlash",
+      "delay": 0.9,
+      "cooldown": 8.0,
+      "damage_percent": 580,
+      "hit_count": 8
+    }
+  ],
+  "buff_skills": [
+    {
+      "name": "PowerBuff",
+      "delay": 0.6,
+      "cooldown": 120.0,
+      "duration": 60.0,
+      "attack_multiplier": 1.2,
+      "damage_multiplier": 1.15
+    }
+  ],
+  "auto_skills": [
+    {
+      "name": "AutoOrb",
+      "cooldown": 0.0,
+      "damage_percent": 180,
+      "hit_count": 3,
+      "interval": 2.0,
+      "starts_active": true
+    }
+  ],
+  "summon_skills": [
+    {
+      "name": "BladeSummon",
+      "delay": 0.75,
+      "cooldown": 45.0,
+      "duration": 30.0,
+      "interval": 1.5,
+      "damage_percent": 240,
+      "hit_count": 5
+    }
+  ]
+}
